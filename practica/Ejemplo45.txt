@@ -1,0 +1,1 @@
+[{"productos":[{"categoria":"Electrónica","id":1001,"cantidad":1,"nombre":"Auriculares Bluetooth"},{"categoria":"Accesorios","id":1002,"cantidad":2,"nombre":"Mouse inalámbrico"},{"categoria":"Accesorios","id":1003,"cantidad":1,"nombre":"Teclado mecánico RGB"}]}]
